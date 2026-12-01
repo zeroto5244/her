@@ -1,222 +1,167 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>𝗧𝗿𝗮𝗱𝗲 𝘄𝗶𝘁𝗵 𝗺𝘂𝗻𝗮𝗮𝗳 - Learning Community</title>
 
-<title>Trade With Munaaf</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-}
+  .card {
+    width: 85%;
+    max-width: 340px; 
+    background: #010a0f;
+    border: 1.5px solid #00d2ff;
+    border-radius: 35px;
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.15);
+  }
 
-body{
-background:#0f172a;
-display:flex;
-justify-content:center;
-align-items:center;
-min-height:100vh;
-color:#fff;
-}
+  .profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 3px solid #00d2ff;
+    object-fit: cover;
+    margin-top: -5px;
+    box-shadow: 0 0 15px #00d2ff;
+  }
 
-/* CARD */
+  h1 {
+    color: #fff;
+    font-size: 20px;
+    margin: 15px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
 
-.container{
-width:95%;
-max-width:420px;
-padding:30px 25px;
-border-radius:18px;
+  .features {
+    text-align: left;
+    margin: 0 auto;
+    width: 90%;
+  }
 
-background:rgba(255,255,255,0.05);
-backdrop-filter:blur(12px);
+  .feature-item {
+    color: #ccc;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+  }
 
-border:1px solid rgba(255,255,255,0.08);
+  .feature-item:last-child { border-bottom: none; }
 
-box-shadow:0 20px 60px rgba(0,0,0,0.6);
-text-align:center;
-}
+  .icon { margin-right: 12px; font-size: 16px; }
 
-/* LOGO */
+  .join-text {
+    color: #eee;
+    font-size: 12px;
+    margin: 20px 0 12px;
+    font-weight: 300;
+  }
 
-.logo{
-width:80px;
-height:80px;
-border-radius:50%;
-border:2px solid #FFD700;
-margin-bottom:12px;
-}
+  .telegram-btn {
+    display: block;
+    background: linear-gradient(90deg, #00d2ff 0%, #9247ff 100%);
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0, 210, 255, 0.3);
+  }
 
-/* TEXT */
+  .hindi-quote {
+    color: #bbb;
+    font-size: 13px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
 
-h1{
-font-size:22px;
-color:#FFD700;
-margin-bottom:6px;
-}
+  .footer-box {
+    border: 1px solid rgba(0, 210, 255, 0.2);
+    border-radius: 12px;
+    padding: 8px;
+    font-size: 11px;
+    color: #888;
+  }
 
-h2{
-font-size:15px;
-opacity:0.9;
-margin-bottom:10px;
-}
+  /* Link styling for Agency */
+  .footer-box a { 
+    color: #00d2ff; 
+    font-weight: bold; 
+    text-decoration: none;
+  }
 
-.sub{
-font-size:13px;
-opacity:0.7;
-margin-bottom:18px;
-}
-
-/* BUTTON */
-
-.btn{
-display:block;
-text-decoration:none;
-background:#22c55e;
-color:#000;
-font-weight:700;
-padding:16px;
-border-radius:10px;
-margin:12px 0;
-transition:0.3s;
-}
-
-.btn:hover{
-background:#16a34a;
-transform:scale(1.03);
-}
-
-/* TRUST BOX */
-
-.trust{
-background:rgba(0,255,150,0.08);
-padding:10px;
-border-radius:10px;
-font-size:13px;
-margin-bottom:15px;
-border:1px solid rgba(0,255,150,0.2);
-}
-
-/* LIST */
-
-.points{
-list-style:none;
-font-size:14px;
-text-align:left;
-margin:15px 0;
-}
-
-.points li{
-margin:8px 0;
-}
-
-/* URGENCY */
-
-.timer{
-margin-top:10px;
-font-size:13px;
-color:#facc15;
-}
-
-/* SOCIAL PROOF */
-
-.proof{
-margin-top:12px;
-font-size:12px;
-opacity:0.7;
-}
-
-/* FOOTER BRAND */
-
-.footer{
-margin-top:20px;
-font-size:12px;
-opacity:0.6;
-}
-
-.footer a{
-color:#38bdf8;
-text-decoration:none;
-font-weight:600;
-}
-
-.footer a:hover{
-text-decoration:underline;
-}
-
-/* RISK */
-
-.risk{
-margin-top:10px;
-font-size:11px;
-opacity:0.5;
-}
-
+  .disclaimer {
+    font-size: 9px;
+    color: #444;
+    margin-top: 12px;
+  }
 </style>
 </head>
-
 <body>
 
-<div class="container">
+<div class="card">
+  <img src="https://i.ibb.co/fYCpx8yp/q-Bt-b-Jnk-a-RFk-Nt-FBv-Ex-Yfzy-z-JC3-QHj-8-Cz-TJVQt5-ASNDm-Xzx3fc-I55-Hi63-Tu645pl0-Qw6-Patmd-MJ4-E5-Fvs6-YOG.jpg" alt="𝗧𝗿𝗮𝗱𝗲 𝘄𝗶𝘁𝗵 𝗺𝘂𝗻𝗮𝗮𝗳" class="profile-img">
 
-<img src="https://i.ibb.co/HThtfpR7/Whats-App-Image-2026-01-30-at-8-54-08-PM.jpg" class="logo">
+  <h1>ZERO TO HERO</h1>
 
-<h1>TRADE WITH MUNAAF</h1>
-<h2>NIFTY • BANKNIFTY • OPTIONS</h2>
+  <div class="features">
+    <div class="feature-item"><span class="icon">🌐</span> Learning & Educational Sessions</div>
+    <div class="feature-item"><span class="icon">📊</span> Market Concepts & Awareness</div>
+    <div class="feature-item"><span class="icon">💎</span> Chart Reading Concepts</div>
+    <div class="feature-item"><span class="icon">💻</span> Educational Case Discussions</div>
+  </div>
 
-<p class="sub">
-Daily Intraday Trading Signals & Analysis
-</p>
+  <p class="join-text">Join our learning community and grow your knowledge</p>
 
-<!-- TOP BUTTON -->
-<a href="https://t.me/+2PsKWi3L1Uk3NjZl" class="btn">
-🚀 Join Free Telegram Channel
-</a>
+  <a href="https://t.me/+wv5w2BpxaVE1ZTJl" class="telegram-btn">JOIN TELEGRAM</a>
 
-<div class="trust">
-✔ Trusted by 5,000+ Traders <br>
-✔ Daily Consistent Setups
+  <p class="hindi-quote">नियत अच्छी और मेहनत सच्ची हो, तो कामयाबी जरूर मिलती है।</p>
+
+  <div class="footer-box">
+    This Channel Advertise By <a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank">AD BUILD AGENCY</a>
+  </div>
+
+  <div class="disclaimer">
+    Terms | Privacy | Disclaimer <br>
+    This site is not part of Facebook™ or endorsed by Facebook™.
+  </div>
 </div>
-
-<ul class="points">
-<li>✔ 5–7 High Probability Trades</li>
-<li>✔ Exact Entry, SL & Target</li>
-<li>✔ Beginner Friendly Guidance</li>
-<li>✔ Live Market Updates</li>
-</ul>
-
-<!-- BOTTOM BUTTON -->
-<a href="https://t.me/+2PsKWi3L1Uk3NjZl" class="btn">
-🚀 Join Free Telegram Channel
-</a>
-
-<div class="timer">
-⏳ Free Access Closing Soon
-</div>
-
-<div class="proof">
-📈 Limited Seats • Active Community
-</div>
-
-<p class="risk">
-⚠ Market investments are subject to risk
-</p>
-
-<!-- CLEAN FOOTER -->
-<div class="footer">
-Powered by 
-<a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank">
-AdsBuild Agency
-</a>
-</div>
-
-</div>
-
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3978282005638949');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3978282005638949&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </body>
 </html>
